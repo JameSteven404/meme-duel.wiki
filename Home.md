@@ -10,4 +10,12 @@ Trong **Assets**, chọn ZIP bắt đầu bằng `Meme-Duel-Windows-x64`. Giải
 
 **Lần đầu chơi?** Thử **Đấu tự do → 4 bộ đủ ảnh**. Nếu chưa biết dùng một lá, vào **Kho bài → Phóng to → Xem trên sân** để xem ví dụ.
 
+## Tìm theo tình huống
+
+- [Ván đầu tiên](https://github.com/JameSteven404/meme-duel/wiki/Van-dau) · Gọi Swole Doge và Cheems trong cùng một lượt, sửa lỗi thiếu DLL.
+- [Luật chơi](https://github.com/JameSteven404/meme-duel/wiki/Luat-choi) · Tính sát thương, đáp trả và kiểm tra nguyên liệu triệu hồi.
+- [Bộ bài và Phong Ấn](https://github.com/JameSteven404/meme-duel/wiki/Bo-bai) · Chọn một trong bốn bộ đủ ảnh, kiểm tra mảnh nào chưa được tính.
+- [Đấu với bạn](https://github.com/JameSteven404/meme-duel/wiki/Dau-voi-ban) · Tạo phòng LAN, nhận biết Internet Beta và nối lại khi rớt mạng.
+- [Báo lỗi và góp ý](https://github.com/JameSteven404/meme-duel/wiki/Gop-y) · Gửi đúng mẫu kèm mã lá, lượt và pha.
+
 [English guide](https://github.com/JameSteven404/meme-duel/blob/main/README.en.md) · [Thảo luận](https://github.com/JameSteven404/meme-duel/discussions) · [Đóng góp](https://github.com/JameSteven404/meme-duel/blob/main/CONTRIBUTING.md)

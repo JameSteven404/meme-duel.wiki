@@ -1,0 +1,1 @@
+[Trang chủ Wiki](https://github.com/JameSteven404/meme-duel/wiki) · [Luật chi tiết](https://github.com/JameSteven404/meme-duel/blob/main/docs/rust/LUAT.md) · [Bản phát hành](https://github.com/JameSteven404/meme-duel/releases) · [Báo lỗi và góp ý](https://github.com/JameSteven404/meme-duel/wiki/Gop-y)
